@@ -1,0 +1,22 @@
+Build a rough 3D rehearsal video (a grey box) of my shot list with this folder.
+
+First read README.md, films/starter/film.cpp and engine/scene.hpp.
+On Windows run doctor.py, then use guide.py (try "py -3" if "python" is missing).
+On Mac run mac_guide.py --check, then use mac_guide.py.
+If a tool is missing, tell me which one. Do not install anything without asking.
+
+Make a new film with --new and a short lowercase name. Only edit that film's folder.
+Use simple shapes. I must be able to tell what each thing is from its outline alone.
+Give every shot its own camera position, lens and move, exactly as the shot list says.
+Keep sizes true to the shot list, and keep things on the same side of the screen from shot to shot.
+Count in whole frames. The shots must add up to the exact length I asked for.
+
+Check the shots with --info. Render the hardest shot alone with --shot N and look at it.
+Then render the whole film. Look at the first, middle and last frame of every shot,
+and at both sides of every cut. If I could not follow the action with the sound off, fix it and render again.
+
+When you are done, give me the MP4 path, the shot timings and the command to render it again.
+Stop there. Do not generate any pictures or video yet.
+
+My idea, the length and the shot list:
+
